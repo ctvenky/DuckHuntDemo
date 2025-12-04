@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Duck Hunt",
+  "description": "An AR-style Duck Hunt game where you aim with your hand gestures. Features a Gemini-powered snarky dog announcer.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
